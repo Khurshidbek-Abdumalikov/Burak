@@ -4,7 +4,7 @@
   "description": "this is burak project backend",
   "main": "src/server.ts",
   "scripts": {
-    "train": "nodemon train.js",
+    "train": "nodemon --exec ts-node src/train.ts",
     "start": "ts-node src/server.ts",
     "start:dev": "nodemon --exec ts-node src/server.ts",
     "build": "tsc",
