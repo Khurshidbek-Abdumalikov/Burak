@@ -1,6 +1,7 @@
 import express from "express";
 import path from "path";
 import router from "./router"
+import routerAdmin from "./routerrAdmin"
 
 /** 1-ENTERANCE */ // kirish / public,  module packagelar
 const app = express();
@@ -15,6 +16,8 @@ app.set("views", path.join(__dirname, "views"));
 app.set("view engine", "ejs");
 
 /** 4-ROUTERS*/
-app.use("/", router)  //Middleware Design Pattern
+// SSR: EJS
+app.use("/admin", routerAdmin);          // SPA: REACT API service 
+app.use("/", router);                     //Middleware Design Pattern 
 
 export default app; // module.exports
