@@ -5,5 +5,7 @@
     class => PASCAL                                 MemberService
     folder => KEBAB
     css => SNAKE                                    button_style
+ -ERROR handling
+ 
 
 */
