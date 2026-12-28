@@ -9,3 +9,9 @@
 
 
 */
+
+/*
+    traditinal API
+    Rest api
+    GraphQL api
+*/
