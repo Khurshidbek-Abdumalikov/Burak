@@ -2,12 +2,15 @@ import express from "express";
 import path from "path";
 import router from "./router"
 import routerAdmin from "./routerrAdmin"
+import morgan from "morgan"
+import { MORGAN_FORMAT } from "./libs/config"
 
 /** 1-ENTERANCE */ // kirish / public,  module packagelar
 const app = express();
 app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: true })); //formdan kelgan requestlarni olish
 app.use(express.json());
+app.use(morgan(MORGAN_FORMAT));
 
 /** 2-SESSIONS*/ // API larni chaqirish
 
