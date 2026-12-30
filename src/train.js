@@ -1,11 +1,11 @@
-function calculateSumOfNumbers(arr) {
-  let sum = 0;
-  for (const item of arr) {
-    if (typeof item === "number") {
-      sum += item;
-    }
-  }
-  return sum;
-}
+function objectToArray(obj) {
+const result = Object.entries(obj);
+return result
+};
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+console.log(objectToArray({a:10, b: 20}))
+
+
+// Shunday function yozing, 
+// u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. 
+// MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
