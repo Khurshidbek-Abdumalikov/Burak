@@ -11,7 +11,14 @@
 */
 
 /*
-    traditinal API
+    Traditinal API
     Rest api
     GraphQL api
+*/
+
+
+
+/*
+    Traditional FD => SSR (Admin)  => EJS
+    Modern FD      => SPA (User) => REACT
 */

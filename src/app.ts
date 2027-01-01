@@ -20,7 +20,7 @@ app.set("view engine", "ejs");
 
 /** 4-ROUTERS*/
 // SSR: EJS
-app.use("/admin", routerAdmin);          // SPA: REACT API service 
-app.use("/", router);                     //Middleware Design Pattern 
+app.use("/admin", routerAdmin);     //SSR     // SPA: REACT API service 
+app.use("/", router);               //SPA      //Middleware Design Pattern 
 
 export default app; // module.exports
