@@ -31,7 +31,7 @@ memberController.login = async (req: Request, res: Response) => {
      result = await memberService.login(input);
         //   TODO: TOKENS
 
-    res.send(result);
+    res.send({member: result});
   } catch (err) {
     console.log("Error, Login:", err);
     if (err instanceof Errors) res.status(err.code).json(err);
