@@ -1,11 +1,6 @@
-function objectToArray(obj) {
-const result = Object.entries(obj);
-return result
-};
+function hasProperty(obj, key) {
+  return Object.keys(obj).includes(key);
+}
 
-console.log(objectToArray({a:10, b: 20}))
-
-
-// Shunday function yozing, 
-// u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. 
-// MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); 
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  
